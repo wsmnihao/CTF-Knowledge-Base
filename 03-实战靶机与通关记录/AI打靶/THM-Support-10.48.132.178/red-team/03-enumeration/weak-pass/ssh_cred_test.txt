@@ -1,0 +1,5 @@
+[root:root] -> root@10.48.132.178: Permission denied (publickey).
+[admin:admin] -> admin@10.48.132.178: Permission denied (publickey).
+[user:user] -> user@10.48.132.178: Permission denied (publickey).
+[root:toor] -> root@10.48.132.178: Permission denied (publickey).
+[admin:password] -> admin@10.48.132.178: Permission denied (publickey).

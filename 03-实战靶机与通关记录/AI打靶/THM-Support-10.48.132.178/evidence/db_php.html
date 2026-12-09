@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal API</title>
+    <link href="layout/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand">Support Dashboard</span>
+        <a href="dashboard.php" class="btn btn-sm btn-outline-light">Home</a>
+        <a href="logout.php" class="btn btn-sm btn-danger ms-2">Logout</a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <h3>Internal User API</h3>
+
+    <div class="alert alert-info">
+        As a helpdesk user, you can query your own profile:
+        <code>/user/1</code>
+    </div>
+
+    <div class="card mt-3">
+        <div class="card-header bg-secondary text-white">API Request</div>
+        <div class="card-body">
+            <pre>GET /user/1</pre>
+        </div>
+    </div>
+
+    <div class="card mt-3">
+        <div class="card-header bg-dark text-white">API Response</div>
+        <div class="card-body">
+		            <pre>{
+    "email": "specialadmin@support.thm",
+    "2FA": false,
+    "admin": true
+}</pre>
+        </div>
+    </div>
+
+</div>
+
+
+<footer class="mt-5 py-4 bg-light border-top">
+    <div class="container d-flex justify-content-between align-items-start flex-wrap">
+
+        <span class="text-muted">
+            &copy; 2026 Support Operations
+        </span>
+
+        <div class="d-flex gap-3 align-items-center">
+
+            <!-- Theme selector -->
+            <div class="dropdown">
+                <button class="btn btn-outline-secondary dropdown-toggle"
+                        type="button"
+                        data-bs-toggle="dropdown">
+                    Select Theme
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="?skin=default">Default</a></li>
+                    <li><a class="dropdown-item text-danger" href="?skin=red">Red</a></li>
+                    <li><a class="dropdown-item text-success" href="?skin=green">Green</a></li>
+                    <li><a class="dropdown-item text-primary" href="?skin=blue">Blue</a></li>
+                </ul>
+            </div>
+
+
+                            <form method="POST" id="sysForm">
+                    <select name="sys"
+                            class="form-select"
+                            onchange="document.getElementById('sysForm').submit();">
+
+                        <option value="date"
+                            >
+                            Date
+                        </option>
+
+                        <option value='date +"%H:%M:%S"'
+                            >
+                            Time
+                        </option>
+
+                    </select>
+                </form>
+            
+        </div>
+    </div>
+
+
+    <div class="container mt-3">
+        
+                    <div class="alert alert-dark">
+                <pre class="mb-0">Wed Dec  9 03:39:35 UTC 2026
+&lt;?php
+$users = [
+    1 =&gt; [
+        &#039;email&#039; =&gt; &#039;specialadmin@support.thm&#039;,
+        &#039;password&#039; =&gt; &#039;support110&#039;,
+        &#039;2FA&#039; =&gt; false,
+        &#039;admin&#039; =&gt; true
+    ],
+    2 =&gt; [
+        &#039;email&#039; =&gt; &#039;IT@support.thm&#039;,
+        &#039;password&#039; =&gt; &#039;ITPass123&#039;,
+        &#039;2FA&#039; =&gt; false,
+        &#039;admin&#039; =&gt; false
+    ],
+    3 =&gt; [
+        &#039;email&#039; =&gt; &#039;help@support.thm&#039;,
+        &#039;password&#039; =&gt; &#039;snoopy&#039;,
+        &#039;2FA&#039; =&gt; false,
+        &#039;admin&#039; =&gt; false
+    ],
+];
+</pre>
+            </div>
+            </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

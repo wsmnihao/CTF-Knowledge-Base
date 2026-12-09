@@ -1,0 +1,2 @@
+# Authorized targets (TryHackMe lab, user-provided)
+10.48.132.178

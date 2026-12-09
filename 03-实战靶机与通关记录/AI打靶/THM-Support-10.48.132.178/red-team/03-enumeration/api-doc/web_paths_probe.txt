@@ -1,0 +1,10 @@
+[404] /phpMyAdmin/
+[404] /twiki/
+[404] /dav/
+[404] /dvwa/
+[404] /mutillidae/
+[404] /phpinfo.php
+[404] /robots.txt
+[404] /.git/
+[404] /admin/
+[404] /backup/

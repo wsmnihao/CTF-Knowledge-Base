@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Wed Dec  9 11:06:43 2026 as: /usr/lib/nmap/nmap -&#45;privileged -sT -sV -n -Pn -T4 -p1-10000 -oX - 10.48.132.178 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sT -sV -n -Pn -T4 -p1-10000 -oX - 10.48.132.178" start="1796785603" startstr="Wed Dec  9 11:06:43 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="10000" services="1-10000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796785603" endtime="1796785808"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="10.48.132.178" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="9997">
+<extrareasons reason="conn-refused" count="9997" proto="tcp" ports="1-21,23-79,81-6175,6177-10000"/>
+</extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.11" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="Apache httpd" version="2.4.58" extrainfo="(Ubuntu)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.58</cpe></service></port>
+<port protocol="tcp" portid="6176"><state state="filtered" reason="no-response" reason_ttl="0"/></port>
+</ports>
+<times srtt="202705" rttvar="2268" to="211777"/>
+</host>
+<runstats><finished time="1796785808" timestr="Wed Dec  9 11:10:08 2026" summary="Nmap done at Wed Dec  9 11:10:08 2026; 1 IP address (1 host up) scanned in 205.62 seconds" elapsed="205.62" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
